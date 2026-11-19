@@ -1,6 +1,6 @@
 cask "tinymuesli" do
-  version "0.6.0"
-  sha256 "5733e0ed4870aa19e51364dd2b43c81c1429ef26248729972c665eac0844cf66"
+  version "0.7.0"
+  sha256 "2da4e20271ea55e0e272e7d011d547f56c2dc3b51584c3917573823cc2970f79"
 
   url "https://github.com/PotentialHedge/tinymuesli/releases/download/v#{version}/tinyMuesli-#{version}.zip"
   name "tinyMuesli"
